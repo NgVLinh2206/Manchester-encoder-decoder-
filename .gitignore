@@ -1,0 +1,28 @@
+
+# Vivado generated files
+*.jou
+*.log
+*.str
+*.dmp
+*.pb
+*.wdb
+*.wcfg
+*.bit
+*.bin
+*.ltx
+*.dcp
+
+# Vivado project generated directories
+.Xil/
+*.cache/
+*.gen/
+*.hw/
+*.runs/
+*.ip_user_files/
+*.sim/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.swp
+*~
