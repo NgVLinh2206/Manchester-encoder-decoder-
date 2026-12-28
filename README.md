@@ -49,8 +49,12 @@ Xem nhanh mã nguồn: `TTCS2_CuoiKy/TTCS2_CuoiKy.srcs/sources_1/new/`.
 ## Kết quả
 
 - Mô phỏng: `HELLO OK`.
+ - <img width="1696" height="902" alt="image" src="https://github.com/user-attachments/assets/3fb43985-26bf-4e27-801b-75434db93b30" />
 - Trên kit: nhận lại đúng `HELLO` và chuỗi 17 ký tự gửi liên tục.
+ - <img width="1595" height="862" alt="image" src="https://github.com/user-attachments/assets/5a156a10-d590-4398-94d9-8774e53c5717" />
+  - <img width="1607" height="912" alt="image" src="https://github.com/user-attachments/assets/b5af8ebc-8870-448f-94bd-b545c27e9a6b" />
 - Timing đạt ở 100 MHz (WNS 4,066 ns); tài nguyên gồm cả ILA: 1567 LUT, 2396 FF, 11 BRAM.
+
 
 ## Báo cáo
 
