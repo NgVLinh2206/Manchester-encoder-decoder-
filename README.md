@@ -19,6 +19,8 @@ PC --UART--> uart_rx --> manchester_encoder --> manchester_decoder --> uart_tx_f
 ## Cấu trúc thư mục
 
 ```
+BaoCao/                               Báo cáo đề tài (PDF)
+
 TTCS2_CuoiKy/
   TTCS2_CuoiKy.xpr                    Project Vivado (mở file này)
   TTCS2_CuoiKy.srcs/
@@ -49,6 +51,10 @@ Xem nhanh mã nguồn: `TTCS2_CuoiKy/TTCS2_CuoiKy.srcs/sources_1/new/`.
 - Mô phỏng: `HELLO OK`.
 - Trên kit: nhận lại đúng `HELLO` và chuỗi 17 ký tự gửi liên tục.
 - Timing đạt ở 100 MHz (WNS 4,066 ns); tài nguyên gồm cả ILA: 1567 LUT, 2396 FF, 11 BRAM.
+
+## Báo cáo
+
+Báo cáo đầy đủ của đề tài (PDF): BaoCao/BaoCao_Manchester_Encoder_Decoder.pdf
 
 
 ## Tác giả
