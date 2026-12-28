@@ -53,6 +53,6 @@ Xem nhanh mã nguồn: `TTCS2_CuoiKy/TTCS2_CuoiKy.srcs/sources_1/new/`.
 
 ## Tác giả
 
-Nguyễn Văn Linh - DT070230 
-Học phần: Thực tập cơ sở 2 — Học viện Kỹ thuật Mật mã
-GVHD: ThS. Nguyễn Thanh Ngọc
+- Nguyễn Văn Linh - DT070230 
+- Học phần: Thực tập cơ sở 2 — Học viện Kỹ thuật Mật mã
+- GVHD: ThS. Nguyễn Thanh Ngọc
