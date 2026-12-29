@@ -3,7 +3,7 @@ Manchester Encoder/Decoder truyền dữ liệu trên FPGA Arty A7-35T.
 
 
 Đề tài cá nhân kết thúc học phần Thực Tập Cơ Sở 2.
-Thiết kế bộ mã hóa và giải mã Manchester bằng VHDL, chạy trên kit Digilent Arty A7-35T (Vivado 2022.2). Máy tính gửi dữ liệu qua UART, dữ liệu đi qua bộ mã hóa và bộ giải mã Manchester rồi được gửi trả về máy tính.
+Thiết kế bộ mã hóa và giải mã Manchester bằng VHDL, chạy trên kit Arty A7-35T (Vivado 2022.2). Máy tính gửi dữ liệu qua UART, dữ liệu đi qua bộ mã hóa và bộ giải mã Manchester rồi được gửi trả về máy tính.
 
 ```
 PC --UART--> uart_rx --> manchester_encoder --> manchester_decoder --> uart_tx_fifo --UART--> PC
