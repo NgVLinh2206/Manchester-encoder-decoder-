@@ -49,7 +49,7 @@ begin
 
     stim: process
     begin
-        -- Reset không ??ng b? ban ??u
+
         rst_n <= '0';
         wait for 35 ns;
         rst_n <= '1';
@@ -60,11 +60,11 @@ begin
         wait until rising_edge(done);
         wait for 20 us;
 
-        -- 2. Test nhi?u byte liên ti?p (0x48, 0x45, 0x4C, 0x4C, 0x4F -> "HELLO")
+        -- 2. Test nhieu byte lien tiep (0x48, 0x45, 0x4C, 0x4C, 0x4F -> "HELLO")
         send_byte(data_in, data_valid, busy, x"48");
         wait until rising_edge(done);
 
-        -- Th? reset không ??ng b? gi?a ch?ng khi ?ang phát byte k? ti?p
+        -- Th? reset kh ng ??ng b? gi?a ch?ng khi ?ang ph t byte k? ti?p
         send_byte(data_in, data_valid, busy, x"45");
         wait for 15 us;
         rst_n <= '0';
@@ -74,7 +74,7 @@ begin
         rst_n <= '1';
         wait for 5 us;
 
-        -- G?i ti?p chu?i "ELLO"
+        -- Gui tiep chuoi "ELLO"
         send_byte(data_in, data_valid, busy, x"45");
         wait until rising_edge(done);
         send_byte(data_in, data_valid, busy, x"4C");

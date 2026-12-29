@@ -67,7 +67,6 @@ begin
                 count <= count - 1;
             end if;
 
-            -- UART TX (giong uart_tx)
             case state is
                 when IDLE =>
                     tx_reg  <= '1';
