@@ -1,5 +1,5 @@
 # Manchester-encoder-decoder-
-Manchester Encoder/Decoder truyền dữ liệu trên  trên FPGA Arty A7-35T.
+Manchester Encoder/Decoder truyền dữ liệu trên FPGA Arty A7-35T.
 
 
 Đề tài cá nhân kết thúc học phần Thực Tập Cơ Sở 2.
