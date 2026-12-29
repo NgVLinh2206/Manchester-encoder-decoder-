@@ -29,7 +29,6 @@ TTCS2_CuoiKy/
       manchester_encoder.vhd          Bộ mã hóa Manchester
       manchester_decoder.vhd          Bộ giải mã Manchester
       uart_tx_fifo.vhd                UART phát có FIFO 16 byte
-      uart_tx.vhd                     UART phát cơ bản (không dùng trong Block Design)
     sources_1/bd/design_1/            Block Design: 4 khối + ILA
     sim_1/new/                        Testbench
       tb_manchester_encoder.vhd
